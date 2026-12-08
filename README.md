@@ -40,7 +40,7 @@ Which countries offer a *similar* environment for foreign investment, and which 
 | Conflict-Exposed Fragile States | 12 | Russia, Ukraine, Turkey, Nigeria | 0.9% |
 | Crisis Economies | 3 | Venezuela, Yemen, Chad | −11.4% |
 
-![K-means cluster profiles](kmeans_profiles.png)
+![K-means cluster profiles](images/kmeans_profiles.png)
 
 - **There's a trade-off between stability and growth.** The strongest-institution countries grow the slowest, and the fastest growers have weaker legal protection and are mostly autocracies.
 - **The two methods mostly agree.** Ward and K-means find the same broad structure (ARI = 0.53, far above average linkage at 0.40 and centroid at 0.29). They disagree mainly on borderline countries such as the US, France and the UAE.
@@ -53,12 +53,32 @@ Which countries offer a *similar* environment for foreign investment, and which 
 
 **Ward dendrogram, cut at 6 clusters**
 
-![Ward dendrogram](ward_dendrogram.png)
+![Ward dendrogram](images/ward_dendrogram.png)
 
 **Elbow chart for K-means**
 
-![Elbow chart](elbow_chart.png)
+![Elbow chart](images/elbow_chart.png)
 
+</details>
+
+
+## How to run
+
+```bash
+git clone https://github.com/nadeer4/country-investment-clustering.git
+cd country-investment-clustering
+pip install -r requirements.txt
+jupyter notebook country_investment_clustering.ipynb
+```
+
+## Repository structure
+
+```
+├── country_investment_clustering.ipynb   # Full analysis: exploration → clustering → profiles → recommendation
+├── data/countryriskdata.csv              # 122 countries × 14 variables
+├── images/                               # Figures used in this README
+└── requirements.txt
+```
 
 ## Data
 
